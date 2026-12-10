@@ -1,4 +1,5 @@
-﻿.venv/
+# Python
+.venv/
 venv/
 env/
 __pycache__/
@@ -22,3 +23,4 @@ dist/
 htmlcov/
 .DS_Store
 Thumbs.db
+.streamlit/secrets.toml
